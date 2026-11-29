@@ -1,6 +1,17 @@
 {
   "news": [
     {
+      "title": "Sub-agent registration stalls, leaving migrants at the mercy of unregulated brokers ",
+      "link": "https://www.tbsnews.net/bangladesh/migration/sub-agent-registration-stalls-leaving-migrants-mercy-unregulated-brokers",
+      "pubDate": "Sun, 29 Nov 2026 07:05 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/11/23/manpower_migrant_worker.jpg",
+      "snippet": "The government amended the Overseas Employment and Migrants Act in September 2023 to recognise sub-agents and introduced registration rules in July 2025. However, implementation remains stalled amid disagreements over the registration mechanism, whil..."
+    },
+    {
       "title": "Man stabbed to death after row with fellow tenant in Pallabi",
       "link": "https://www.tbsnews.net/bangladesh/crime/man-stabbed-death-after-row-fellow-tenant-pallabi-1617011",
       "pubDate": "Sun, 29 Nov 2026 01:50 +0600",
@@ -213,10 +224,10 @@
       "title": "13th National SME Product Fair records Tk14.19cr in sales, Tk20.43cr in orders",
       "link": "https://www.tbsnews.net/economy/13th-national-sme-product-fair-records-tk1419cr-sales-tk2043cr-orders-1616871",
       "pubDate": "Sat, 28 Nov 2026 21:05 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/28/sme_products_fair.jpg",
       "snippet": "Entrepreneurs from across the country received purchase orders worth Tk20.43 crore, with the amount expected to rise further before the next fair."
     },
@@ -835,18 +846,7 @@
       "icon": "📈",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/26/paradox_to_puzzle_11.jpg",
       "snippet": "Bangladesh made undeniable strides against extreme poverty, yet cross-country benchmarks tell a sobering story: what happened to the Bangladesh Surprise?"
-    },
-    {
-      "title": "BB turns to dollar swaps with commercial banks to stabilise exchange rate",
-      "link": "https://www.tbsnews.net/economy/banking/bb-turns-dollar-swaps-commercial-banks-stabilise-exchange-rate-1614241",
-      "pubDate": "Thu, 26 Nov 2026 07:20 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/08/29/untitled_design_14.jpg",
-      "snippet": "Bankers say the central bank has taken the initiative to increase dollar supply through swaps as commercial banks face heavy pressure to meet government letter of credit (LC) payments."
     }
   ],
-  "updatedAt": "2026-11-28T20:27:46.379Z"
+  "updatedAt": "2026-11-29T01:31:25.491Z"
 }
