@@ -1,37 +1,411 @@
 {
   "news": [
     {
-      "title": "Tarique Rahman joins 'Prime Minister's Executive Dialogue' with UNOs",
-      "link": "https://www.tbsnews.net/bangladesh/tarique-rahman-joins-prime-ministers-executive-dialogue-unos-1620146",
-      "pubDate": "Tue, 01 Dec 2026 20:20 +0600",
+      "title": "Political violence kills 13, injures 440 in November: HRSS",
+      "link": "https://www.tbsnews.net/bangladesh/political-violence-kills-13-injures-440-november-hrss-1621226",
+      "pubDate": "Wed, 02 Dec 2026 18:30 +0600",
       "category": "Bangladesh",
       "color": "#0288d1",
       "bg": "#e1f5fe",
       "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/image-452323-1796134741.jpg",
-      "snippet": "The prime minister was accompanied by his wife, Dr Zubaida Rahman, vice-president of the Ziaur Rahman Foundation."
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/political_violance.jpg",
+      "snippet": "The report also documented violence against women and children, mob attacks, labour rights violations, assaults on journalists and restrictions on freedom of expression and assembly."
+    },
+    {
+      "title": "Ex-AL lawmaker Shirin Ahmed, son sent to jail in July Uprising murder case",
+      "link": "https://www.tbsnews.net/bangladesh/court/ex-al-lawmaker-shirin-ahmed-son-sent-jail-july-uprising-murder-case-1621221",
+      "pubDate": "Wed, 02 Dec 2026 18:25 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/shirin_ahmed.jpg",
+      "snippet": "Police say preliminary evidence links the former reserved-seat MP and her son to the killing of electrician Shamim Hawlader in Mohammadpur on 20 July 2024."
+    },
+    {
+      "title": "150 flower species to feature at Ctg's DC Park flower festival from 2 Jan",
+      "link": "https://www.tbsnews.net/bangladesh/150-flower-species-feature-ctgs-dc-park-flower-festival-2-jan-1621216",
+      "pubDate": "Wed, 02 Dec 2026 18:20 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/whatsapp_image_2026-12-01_at_11.22.08_pm.jpeg",
+      "snippet": "The month-long event will also feature children's drawing competitions, a traditional pitha fair and daily cultural programmes."
+    },
+    {
+      "title": "Govt to hold concerts across divisions, districts from 2-16 Dec for Month of Victory",
+      "link": "https://www.tbsnews.net/bangladesh/govt-hold-concerts-across-divisions-districts-2-16-dec-victory-month-1621211",
+      "pubDate": "Wed, 02 Dec 2026 18:15 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/victory_month_concert.jpg",
+      "snippet": "The programmes will feature Liberation War and July Uprising songs, documentary screenings, fairs and television campaigns."
+    },
+    {
+      "title": "President reaffirms Bangladesh's resolute support for independent Palestinian ",
+      "link": "https://www.tbsnews.net/foreign-policy/president-reaffirms-bangladeshs-resolute-support-independent-palestinian-1621206",
+      "pubDate": "Wed, 02 Dec 2026 18:10 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/president_palestine.png",
+      "snippet": "During a meeting with the Palestinian ambassador at Bangabhaban, the President also pledges to discuss duty-free imports of Palestinian dates, olive oil and stone with relevant authorities."
+    },
+    {
+      "title": "Titon murder: 'Top criminal' Sweden Aslam sent to jail after remand",
+      "link": "https://www.tbsnews.net/bangladesh/court/titon-murder-top-criminal-sweden-aslam-sent-jail-after-remand-1621196",
+      "pubDate": "Wed, 02 Dec 2026 18:05 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/sweeden_aslam.jpg",
+      "snippet": "Dhaka Metropolitan Magistrate Md Hasib Ullah Piyas passed the order following a police application."
+    },
+    {
+      "title": "Govt approves Tk15,332cr crude oil imports for 2027",
+      "link": "https://www.tbsnews.net/bangladesh/govt-approves-tk15332cr-crude-oil-imports-2027-1621201",
+      "pubDate": "Wed, 02 Dec 2026 18:05 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/crude-oil.jpg",
+      "snippet": "Saudi Arabia, UAE to supply 7 lakh tonnes each under G2G arrangements."
+    },
+    {
+      "title": "Govt prioritising hospital, overall waste management: Muhit",
+      "link": "https://www.tbsnews.net/bangladesh/health/govt-prioritising-hospital-overall-waste-management-muhit-1621191",
+      "pubDate": "Wed, 02 Dec 2026 18:05 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/ma_muhit.png",
+      "snippet": "The state minister says untreated hospital wastewater is contaminating water sources, fish and the food chain, exposing people to health risks even without antibiotic use."
+    },
+    {
+      "title": "Govt to import 14 lakh tonnes of crude oil from Saudi Arabia, UAE in 2027",
+      "link": "https://www.tbsnews.net/bangladesh/govt-import-14-lakh-tonnes-crude-oil-saudi-arabia-uae-2027-1621201",
+      "pubDate": "Wed, 02 Dec 2026 18:05 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/crude-oil.jpg",
+      "snippet": "Saudi Arabia, UAE to supply 7 lakh tonnes each under G2G arrangements."
+    },
+    {
+      "title": "50th dead Gangetic dolphin recovered from Halda, fishing nets suspected",
+      "link": "https://www.tbsnews.net/bangladesh/50th-dead-gangetic-dolphin-recovered-halda-fishing-nets-suspected-1621186",
+      "pubDate": "Wed, 02 Dec 2026 18:00 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/938476827_1720268776324416_2659373446046918180_n.jpg",
+      "snippet": "Researchers suspect the female dolphin died after becoming entangled in a fishing net, raising fresh concerns over threats to the endangered species in the river."
+    },
+    {
+      "title": "Swapon vows people's resistance along border against conspiracies",
+      "link": "https://www.tbsnews.net/bangladesh/politics/swapon-vows-peoples-resistance-along-border-against-conspiracies-1621176",
+      "pubDate": "Wed, 02 Dec 2026 17:55 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/bhashani_janashakti_party.png",
+      "snippet": "Speaking at a rally in Dhaka, the adviser says no foreign power will be allowed to dominate Bangladesh's territory, culture or independence."
+    },
+    {
+      "title": "PM Tarique urges people to rise again to defend sovereignty",
+      "link": "https://www.tbsnews.net/bangladesh/pm-tarique-urges-people-rise-again-defend-sovereignty-1621161",
+      "pubDate": "Wed, 02 Dec 2026 17:50 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/pm_tarique.jpg",
+      "snippet": "Invoking 1971 and 2024 struggles, Tarique urges national unity."
+    },
+    {
+      "title": "Students need early exposure to leadership responsibilities: Bobby Hajjaj",
+      "link": "https://www.tbsnews.net/bangladesh/education/students-need-early-exposure-leadership-responsibilities-bobby-hajjaj-1621166",
+      "pubDate": "Wed, 02 Dec 2026 17:50 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/bobby_hajjaj.png",
+      "snippet": "Under Plan International Bangladesh's 'Girls Takeover' initiative, a fourth-grade student from Nilphamari symbolically performed the duties of the state minister for a day, gaining first-hand exposure to government responsibilities and decision-makin..."
+    },
+    {
+      "title": "Golden Aman fields promise bumper harvest in Feni ",
+      "link": "https://www.tbsnews.net/agriculture/golden-aman-fields-promise-bumper-harvest-feni-1621156",
+      "pubDate": "Wed, 02 Dec 2026 17:45 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2021/01/21/aman_paddy.jpeg",
+      "snippet": "Harvesting has been completed on 58% of the cultivated land, while a trial of the new BRRI-109 variety in Sonagazi has yielded 6.94 tonnes per hectare, raising hopes of higher productivity."
+    },
+    {
+      "title": "Arson at Yunus's ancestral home: Accused says he was paid to carry out attack",
+      "link": "https://www.tbsnews.net/bangladesh/crime/arson-yunuss-ancestral-home-accused-says-he-was-paid-carry-out-attack-1621146",
+      "pubDate": "Wed, 02 Dec 2026 17:35 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/arson_attack.jpg",
+      "snippet": "Police probe whether the attackers were hired after an accused claimed he received Tk1,000."
+    },
+    {
+      "title": "3 arrested with firearms, ammunition in separate Ctg police raids",
+      "link": "https://www.tbsnews.net/bangladesh/law-order/3-arrested-firearms-ammunition-separate-ctg-police-raids-1621086",
+      "pubDate": "Wed, 02 Dec 2026 17:20 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/939809666_1708393954399197_356304197698295470_n.jpg",
+      "snippet": "Police recovered a foreign-made pistol, four rounds of ammunition and sharp weapons from two suspects in Akbar Shah, while another was arrested with a locally made gun and two cartridges in Bayezid Bostami."
+    },
+    {
+      "title": "RTI Forum demands judges' status for information commissioners",
+      "link": "https://www.tbsnews.net/bangladesh/rti-forum-demands-judges-status-information-commissioners-1621071",
+      "pubDate": "Wed, 02 Dec 2026 17:15 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/10/02/08_panorama_16.3.2026_copy.jpg",
+      "snippet": "The forum says parity is essential to ensure the commission's independence and effectiveness."
+    },
+    {
+      "title": "1,658 rounds of ammunition, foreign-made pistol recovered from 'robber hideout' in Ramu",
+      "link": "https://www.tbsnews.net/bangladesh/crime/1658-rounds-ammunition-foreign-made-pistol-recovered-robber-hideout-ramu-1621061",
+      "pubDate": "Wed, 02 Dec 2026 17:00 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/922927908_1660520052487194_3258188951443319339_n.jpg",
+      "snippet": "BGB says armed associates of robber Shahin fled the hideout during a joint operation in Majhir Kata, where security personnel also seized a single-barrel gun and two locally made knives."
+    },
+    {
+      "title": "EC to hold talks with Jamaat-led 11-party alliance on 6 Dec, BNP on 8 Dec",
+      "link": "https://www.tbsnews.net/bangladesh/ec-hold-talks-jamaat-led-11-party-alliance-6-dec-bnp-8-dec-1621036",
+      "pubDate": "Wed, 02 Dec 2026 16:55 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/23/image-449051-1795413474.jpg",
+      "snippet": "The commission will review election preparations at a meeting on 7 December, with the Union Parishad polls schedule expected towards the end of next week or later."
+    },
+    {
+      "title": "Govt seeks to expand Bangladesh's role in global maritime trade: State minister",
+      "link": "https://www.tbsnews.net/bangladesh/govt-seeks-expand-bangladeshs-role-global-maritime-trade-state-minister-1620981",
+      "pubDate": "Wed, 02 Dec 2026 16:30 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/05/23/state_minister_razib.jpg",
+      "snippet": "Razib Ahsan says modernising maritime training and developing skilled seafarers will help boost foreign earnings and create more overseas employment opportunities."
+    },
+    {
+      "title": "Bangladesh has no role in US tariff investigation: Commerce minister",
+      "link": "https://www.tbsnews.net/economy/bangladesh-has-no-role-us-tariff-investigation-commerce-minister-1620956",
+      "pubDate": "Wed, 02 Dec 2026 16:20 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/07/30/commerce_minister_khandakar_abdul_muktadir.jpg",
+      "snippet": "Minister says Bangladesh has ample room to expand its global market share, particularly in higher-value textile products."
+    },
+    {
+      "title": "Measles death toll in Bangladesh crosses 1,400",
+      "link": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-bangladesh-crosses-1400-1620936",
+      "pubDate": "Wed, 02 Dec 2026 16:10 +0600",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/09/14/whatsapp_image_2026-05-03_at_14.50.36.jpeg",
+      "snippet": "Meanwhile, 82 new confirmed cases were recorded."
+    },
+    {
+      "title": "ADB approves $350 million financing package to modernise education in Bangladesh",
+      "link": "https://www.tbsnews.net/bangladesh/education/adb-approves-350-million-financing-package-modernise-education-bangladesh",
+      "pubDate": "Wed, 02 Dec 2026 16:10 +0600",
+      "category": "Education",
+      "color": "#e65100",
+      "bg": "#fff3e0",
+      "icon": "🎓",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/09/29/classroom.jpeg",
+      "snippet": "The package comprises a $300 million results-based loan and a $50 million grant from the Global Partnership for Education."
+    },
+    {
+      "title": "Google faces lawsuit from parents over AI integration in US schools",
+      "link": "https://www.tbsnews.net/tech/google-faces-lawsuit-parents-over-ai-integration-us-schools-1620666",
+      "pubDate": "Wed, 02 Dec 2026 12:20 +0600",
+      "category": "Tech",
+      "color": "#1976d2",
+      "bg": "#e3f2fd",
+      "icon": "💻",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2019/11/14/google.jpg",
+      "snippet": "The legal action comes less than a month after Google announced that students using its software in classrooms would not be able to access the company's search engine unless their school districts also agreed to adopt its artificial intelligence tech..."
+    },
+    {
+      "title": "DSE brokers urge BB to scrap Tk2,000cr paid-up capital bar for bank cash dividends",
+      "link": "https://www.tbsnews.net/economy/banking/dse-brokers-urge-bb-scrap-tk2000cr-paid-capital-bar-bank-cash-dividends-1620636",
+      "pubDate": "Wed, 02 Dec 2026 12:05 +0600",
+      "category": "Banking",
+      "color": "#00796b",
+      "bg": "#e0f2f1",
+      "icon": "🏦",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/bb_and_dse_.jpg",
+      "snippet": "According to the DBA, paid-up capital merely reflects the money shareholders originally invested and ignores retained earnings, reserves, accumulated losses and asset quality."
+    },
+    {
+      "title": "Break on foreign project loans as debt burden balloons",
+      "link": "https://www.tbsnews.net/economy/break-foreign-project-loans-debt-burden-balloons-1620436",
+      "pubDate": "Wed, 02 Dec 2026 01:25 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/debt-burden.png",
+      "snippet": "Govt cuts foreign project loan by Tk35,000cr as debt servicing doubles inflows."
+    },
+    {
+      "title": "Dollar rate climbs Tk1 in a week to Tk126.20 amid supply pressures",
+      "link": "https://www.tbsnews.net/economy/banking/dollar-rate-climbs-tk1-week-tk12620-amid-supply-pressures-1620431",
+      "pubDate": "Wed, 02 Dec 2026 00:55 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/02/20/br7svige4vpqzdltixg6he7eym.jpg",
+      "snippet": "Higher fuel import bills, mounting payment obligations adding to foreign currency demand."
+    },
+    {
+      "title": "Khosru for self-regulation to ensure good governance in financial, corporate sectors",
+      "link": "https://www.tbsnews.net/economy/khosru-self-regulation-ensure-good-governance-financial-corporate-sectors-1620426",
+      "pubDate": "Wed, 02 Dec 2026 00:35 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/khosru.jpeg",
+      "snippet": "He says laws and government oversight alone will not bring meaningful changes unless professional organisations develop the capacity to regulate their own members."
+    },
+    {
+      "title": "Complaint filed with ministry seeking probe into two education engineering officials over graft allegations",
+      "link": "https://www.tbsnews.net/bangladesh/education/complaint-filed-ministry-seeking-probe-two-education-engineering-officials-over",
+      "pubDate": "Wed, 02 Dec 2026 00:10 +0600",
+      "category": "Education",
+      "color": "#e65100",
+      "bg": "#fff3e0",
+      "icon": "🎓",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/03/16/education_ministry.jpg",
+      "snippet": "The four-page complaint, submitted on 29 November, alleges financial irregularities in the Haor project, commission dealings and irregular payments to contractors, but the claims could not be independently verified."
+    },
+    {
+      "title": "GDP growth overstated by up to 1.13 percentage points annually under AL rule: Titumir",
+      "link": "https://www.tbsnews.net/economy/gdp-growth-overstated-113-percentage-points-annually-under-al-rule-titumir-1620251",
+      "pubDate": "Tue, 01 Dec 2026 21:20 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/titumir_1.jpg",
+      "snippet": "The finance and planning adviser's remarks come amid questions over the reliability of economic data, including a nearly $10 billion gap between export figures reported by different agencies."
+    },
+    {
+      "title": "Government lifts yarn import restrictions in 'broader export interest'",
+      "link": "https://www.tbsnews.net/economy/rmg/government-lifts-yarn-import-restrictions-broader-export-interest-1620236",
+      "pubDate": "Tue, 01 Dec 2026 21:15 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/10/18/yarn.jpg",
+      "snippet": "Garment exporters welcome move, while local spinning mills warn of unfair competition."
+    },
+    {
+      "title": "Banks barred from charging fees for BARTA platform",
+      "link": "https://www.tbsnews.net/economy/banking/banks-barred-charging-fees-barta-platform-1620241",
+      "pubDate": "Tue, 01 Dec 2026 21:15 +0600",
+      "category": "Banking",
+      "color": "#00796b",
+      "bg": "#e0f2f1",
+      "icon": "🏦",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/barta_platform.jpg",
+      "snippet": "Banks cannot impose charges at any stage of local LC transactions, from issuance to final settlement."
+    },
+    {
+      "title": "Age limits removed for admission to grade 2-9",
+      "link": "https://www.tbsnews.net/bangladesh/education/age-limits-removed-admission-grade-2-9-1620206",
+      "pubDate": "Tue, 01 Dec 2026 21:00 +0600",
+      "category": "Education",
+      "color": "#e65100",
+      "bg": "#fff3e0",
+      "icon": "🎓",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2020/12/30/dshe.jpg",
+      "snippet": "The directive follows reports that some schools were imposing age criteria for each grade despite the absence of such requirements in the 2027 admission policy."
+    },
+    {
+      "title": "PM asks ministers, advisers to seek treatment at home, pay own expenses for medical care abroad",
+      "link": "https://www.tbsnews.net/bangladesh/health/pm-asks-ministers-advisers-seek-treatment-home-pay-own-expenses-medical-care",
+      "pubDate": "Tue, 01 Dec 2026 20:40 +0600",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/24/screenshot_2026-11-24_111136.png",
+      "snippet": "He has also verbally instructed that no government funds be allocated for their medical treatment abroad."
+    },
+    {
+      "title": "Mongla Port sets record in cargo handling, profits Tk100.75cr",
+      "link": "https://www.tbsnews.net/economy/mongla-port-sets-record-cargo-handling-profits-tk10075cr-1620166",
+      "pubDate": "Tue, 01 Dec 2026 20:25 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/image-452287-1796131888.jpg",
+      "snippet": "The port handled a record 12.251 million tonnes of cargo during the fiscal year, around 33% above its target. Its revenue stood at Taka 407.06 crore, while net profit reached Taka 100.75 crore."
+    },
+    {
+      "title": "Tk30,000cr furniture industry supports 1cr livelihoods: EPB chief",
+      "link": "https://www.tbsnews.net/economy/industry/tk30000cr-furniture-industry-supports-1cr-livelihoods-epb-chief-1620136",
+      "pubDate": "Tue, 01 Dec 2026 20:15 +0600",
+      "category": "Industry",
+      "color": "#f57c00",
+      "bg": "#fff3e0",
+      "icon": "🏭",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/furniture_industry.jpeg",
+      "snippet": "Sector helps save foreign currency, diversify exports and reduce reliance on RMG, says Mohammad Hasan Arif."
     },
     {
       "title": "BB makes board review mandatory for technology risk assessment reports",
       "link": "https://www.tbsnews.net/economy/banking/bb-makes-board-review-mandatory-technology-risk-assessment-reports-1620101",
       "pubDate": "Tue, 01 Dec 2026 20:00 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Banking",
+      "color": "#00796b",
+      "bg": "#e0f2f1",
+      "icon": "🏦",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2021/11/07/bb.jpg",
       "snippet": "To ensure effective board-level oversight and compliance, Bangladesh Bank directed all scheduled banks to adhere to three mandatory requirements with immediate effect."
-    },
-    {
-      "title": "Fishermen face growing piracy threat in waters off Cox's Bazar",
-      "link": "https://www.tbsnews.net/bangladesh/crime/fishermen-face-growing-piracy-threat-waters-coxs-bazar-1620096",
-      "pubDate": "Tue, 01 Dec 2026 19:50 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/coxs.png",
-      "snippet": "The previous night, three trawlers with around 70 fishermen aboard – FB Raihan, FB Moinuddin and FB Ma-Babar Doa – from Khurushkul Uttar Rastarpra were attacked. With their engines disabled, the boats managed to return to shore on Monday afternoon."
     },
     {
       "title": "Cenbank sets banking hours from 10am to 6pm, transactions until 4pm",
@@ -45,17 +419,6 @@
       "snippet": "The revised schedule, effective from 1 December until further notice, keeps Friday and Saturday as weekly holidays."
     },
     {
-      "title": "July martyr son was barred from being buried in birthplace, father tells ICT",
-      "link": "https://www.tbsnews.net/bangladesh/court/july-martyr-son-was-barred-being-buried-birthplace-father-tells-ict-1620071",
-      "pubDate": "Tue, 01 Dec 2026 19:45 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/04/20/international_crimes_tribunal.jpg",
-      "snippet": "Prosecutor Rafiul Islam conducted the hearing. Other prosecutors, including Faruk Ahmed, Shahidul Islam Sardar and Oli Mia, were also present."
-    },
-    {
       "title": "Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times",
       "link": "https://www.tbsnews.net/economy/banking/investors-rush-tk3000cr-sukuk-bids-exceed-target-more-10-times-1620066",
       "pubDate": "Tue, 01 Dec 2026 19:40 +0600",
@@ -65,17 +428,6 @@
       "icon": "📈",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/30/bangladesh-bank-bond.jpg",
       "snippet": "The government received bids worth Tk30,268 crore for the 182-day Shariah-compliant investment instrument, prompting Bangladesh Bank to allocate units on a pro-rata basis."
-    },
-    {
-      "title": "TIB demands withdrawal of gazette granting judicial powers to executive magistrates",
-      "link": "https://www.tbsnews.net/bangladesh/tib-demands-withdrawal-gazette-granting-judicial-powers-executive-magistrates-1620051",
-      "pubDate": "Tue, 01 Dec 2026 19:30 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/01/07/tib_logo.jpeg",
-      "snippet": "Rights watchdog warns nationwide powers, effective for one year, could enable arbitrary arrests, political harassment and undermine judicial independence."
     },
     {
       "title": "Nvidia's Huang to face Congress after spy scandal triggered leadership crisis",
@@ -89,18 +441,7 @@
       "snippet": ""
     },
     {
-      "title": "Crude bombs exploded at 132 places, 114 vehicles torched across country in 23 days",
-      "link": "https://www.tbsnews.net/bangladesh/crime/crude-bombs-exploded-132-places-114-vehicles-torched-across-country-23-days-1620031",
-      "pubDate": "Tue, 01 Dec 2026 19:00 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/09/18/crude_bomb.jpg",
-      "snippet": "The Manabadhikar Shongskriti Foundation says 13 people were killed in 54 political violence incidents during the month."
-    },
-    {
-      "title": "Garment exports edge down 0.4% in November amid labour unrest",
+      "title": "RMG exports see slight decline amid unrest; overall Nov exports rise 3%",
       "link": "https://www.tbsnews.net/economy/rmg/garment-exports-decline-slightly-november-amid-labour-unrest-1620011",
       "pubDate": "Tue, 01 Dec 2026 18:50 +0600",
       "category": "Economy",
@@ -111,70 +452,15 @@
       "snippet": "Month-long wage protests disrupt production at more than 200 factories across major industrial zones."
     },
     {
-      "title": "BNP leader, JCD member detained with firearms at Padma Bridge, later released",
-      "link": "https://www.tbsnews.net/bangladesh/law-order/bnp-leader-jcd-member-detained-firearms-padma-bridge-later-released-1620016",
-      "pubDate": "Tue, 01 Dec 2026 18:45 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/941306508_2259128801617449_4465455781381005690_n.jpg",
-      "snippet": "The two brothers were released after showing firearm licences, police say, while a video showing them beside firearms and other equipment at the police station goes viral."
-    },
-    {
-      "title": "People must remain ready to defend Bangladesh's sovereignty: Rizvi",
-      "link": "https://www.tbsnews.net/bangladesh/people-must-remain-ready-defend-bangladeshs-sovereignty-rizvi-1620001",
-      "pubDate": "Tue, 01 Dec 2026 18:40 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/939874855_3428605737310859_2386051285808083543_n.jpg",
-      "snippet": "BNP's acting secretary general warns that any attempt to undermine the country's independence will be resisted."
-    },
-    {
-      "title": "Our December begins, Hasina's ends: Salahuddin Ahmed",
-      "link": "https://www.tbsnews.net/bangladesh/our-december-begins-hasinas-ends-salahuddin-ahmed-1619901",
-      "pubDate": "Tue, 01 Dec 2026 17:55 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/screenshot_2026-12-01_164758.jpg",
-      "snippet": "The home minister says alleged clandestine attacks expose Awami League activists' ‘mafia character’ to the country and international community."
-    },
-    {
-      "title": "No attack on Bangladesh's sovereignty will be tolerated: Amir Khosru",
-      "link": "https://www.tbsnews.net/bangladesh/no-attack-bangladeshs-sovereignty-will-be-tolerated-amir-khosru-1619896",
-      "pubDate": "Tue, 01 Dec 2026 17:45 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/amir-khasru-mahmud.jpg",
-      "snippet": "The finance minister warns that those seeking to create instability in Gopalganj and disrupt the country's economic progress will be resisted."
-    },
-    {
-      "title": "HIV cases nearly triple in Barishal in a year",
+      "title": "Barishal HIV cases jump nearly fivefold in a year",
       "link": "https://www.tbsnews.net/bangladesh/health/hiv-cases-nearly-triple-barishal-year-1619891",
       "pubDate": "Tue, 01 Dec 2026 17:40 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2019/08/30/hiv.jpg",
       "snippet": "A total of 1,539 people underwent HIV tests at the hospital’s ART centre this year. Currently, 253 HIV-positive patients are receiving treatment at the hospital, while three patients have died during the period."
-    },
-    {
-      "title": "No amount of 'whitewashing' can alter 1971 Operation Searchlight realities: Delhi responds to Speaker Hafiz Uddin",
-      "link": "https://www.tbsnews.net/foreign-policy/no-amount-whitewashing-can-alter-1971-operation-searchlight-realities-delhi-responds",
-      "pubDate": "Tue, 01 Dec 2026 17:35 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/07/17/randhir_jaiswal.jpg",
-      "snippet": "New Delhi reiterates support for Liberation War; cites Joint Rivers Commission on Ganges treaty renewal."
     },
     {
       "title": "Remittances edge up 1.8% to $2.94b in November",
@@ -185,49 +471,16 @@
       "bg": "#e8f5e9",
       "icon": "📈",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/25/remittance_0.png",
-      "snippet": "November's inflow was slightly higher than the $2.89 billion received in the same month last year."
-    },
-    {
-      "title": "Bangladesh Army warns against misleading AI-generated content on social media",
-      "link": "https://www.tbsnews.net/bangladesh/bangladesh-army-warns-against-misleading-ai-generated-content-social-media-1619811",
-      "pubDate": "Tue, 01 Dec 2026 17:00 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/ai_content_fake_news.jpg",
-      "snippet": "Efforts to identify individuals involved in such misinformation campaigns are ongoing."
-    },
-    {
-      "title": "Resist terrorists, forces undermining country's sovereignty: PM",
-      "link": "https://www.tbsnews.net/bangladesh/politics/resist-terrorists-forces-undermining-countrys-sovereignty-pm-1619821",
-      "pubDate": "Tue, 01 Dec 2026 17:00 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/whatsapp_image_2026-12-01_at_5.55.36_pm.jpeg",
-      "snippet": "The prime minister urges people across political lines to unite against what he describes as renewed attempts to destabilise the country and obstruct its progress."
-    },
-    {
-      "title": "2 arrested over arson attack on Yunus's ancestral home in Ctg",
-      "link": "https://www.tbsnews.net/bangladesh/crime/2-arrested-over-arson-attack-yunuss-ancestral-home-ctg-1619761",
-      "pubDate": "Tue, 01 Dec 2026 16:50 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2022/09/01/1660100471-four-arrested-with-hoarded-diesel-stock-l.jpg",
-      "snippet": "Police say the two suspects are members of the banned Chhatra League and directly took part in the arson."
+      "snippet": "Remittance inflows totalled $14.41 billion in the first five months of FY27, up 10.6% from $13.03 billion in the same period a year earlier."
     },
     {
       "title": "Measles: Death toll reaches 1,397 as 4 more children die",
       "link": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1397-4-more-children-die-1619736",
       "pubDate": "Tue, 01 Dec 2026 16:40 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/08/26/measles.jpg",
       "snippet": "Bangladesh reports 1,245 new suspected cases and 76 laboratory-confirmed infections in 24 hours."
     },
@@ -235,43 +488,21 @@
       "title": "Dengue: Death toll reaches 535 as 2 more die",
       "link": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-535-2-more-die-1619746",
       "pubDate": "Tue, 01 Dec 2026 16:40 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/03/dengue.jpg",
       "snippet": "A total of 934 new patients were admitted to hospitals across the country in 24 hours, with nearly 4,000 currently receiving treatment."
-    },
-    {
-      "title": "Referendum Ordinance itself legally 'ultra vires': Law minister",
-      "link": "https://www.tbsnews.net/bangladesh/referendum-ordinance-itself-legally-ultra-vires-law-minister-1619741",
-      "pubDate": "Tue, 01 Dec 2026 16:35 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/received_2416525489175466.jpeg",
-      "snippet": "Commenting on the referendum questions, the law minister said four questions were included in the Referendum Ordinance instead of a simple single query."
-    },
-    {
-      "title": "Court orders freezing of 4 bank accounts of former BCB director Mallick",
-      "link": "https://www.tbsnews.net/bangladesh/court-orders-freezing-4-bank-accounts-former-bcb-director-mallick-1619781",
-      "pubDate": "Tue, 01 Dec 2026 16:25 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/ismail-haider-mallick.jpg",
-      "snippet": "Accounts holding Tk32.76 lakh frozen following ACC application"
     },
     {
       "title": "MSF calls for stronger community action to prevent dengue in Chattogram",
       "link": "https://www.tbsnews.net/bangladesh/msf-calls-stronger-community-action-prevent-dengue-chattogram-1619721",
       "pubDate": "Tue, 01 Dec 2026 15:55 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/01/dsc07519.jpg.jpeg",
       "snippet": "The organisation reached 57,909 people through door-to-door visits and more than 10.3 million through digital health promotion in 2026"
     },
@@ -386,17 +617,6 @@
       "snippet": "Additional DKK2m will fund rooftop solar power, modern classroom technology and climate education at the university's permanent campus"
     },
     {
-      "title": "Stocks eke out gains despite selling pressure on DSE",
-      "link": "https://www.tbsnews.net/economy/stocks/stocks-eke-out-gains-despite-selling-pressure-dse-1619096",
-      "pubDate": "Mon, 30 Nov 2026 21:40 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2025/09/07/dse.jpg",
-      "snippet": "Turnover rises 3%, while market capitalisation falls."
-    },
-    {
       "title": "Dhaka airport's 3rd terminal set for partial operations as Japanese consortium signs deal",
       "link": "https://www.tbsnews.net/economy/aviation/dhaka-airports-third-terminal-set-partial-operations-japanese-consortium-signs-deal",
       "pubDate": "Mon, 30 Nov 2026 21:40 +0600",
@@ -406,6 +626,17 @@
       "icon": "📈",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/30/938444096_1621853719213174_4873983686484495057_n.jpg",
       "snippet": "The 15-year concession agreement clears a key hurdle to launching the long-delayed facility, with four flights scheduled to operate from the terminal on 16 December."
+    },
+    {
+      "title": "Stocks eke out gains despite selling pressure on DSE",
+      "link": "https://www.tbsnews.net/economy/stocks/stocks-eke-out-gains-despite-selling-pressure-dse-1619096",
+      "pubDate": "Mon, 30 Nov 2026 21:40 +0600",
+      "category": "Economy",
+      "color": "#2e7d32",
+      "bg": "#e8f5e9",
+      "icon": "📈",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2025/09/07/dse.jpg",
+      "snippet": "Turnover rises 3%, while market capitalisation falls."
     },
     {
       "title": "Dollar rate rises by 50 paisa in a week in banking channel",
@@ -430,28 +661,6 @@
       "snippet": "The state minister calls for a countrywide survey by experts to establish reliable data on the disease and strengthen treatment facilities at upazila and primary healthcare levels."
     },
     {
-      "title": "Govt to cut tax rates for textile, agriculture, livestock, fisheries sectors",
-      "link": "https://www.tbsnews.net/economy/govt-cut-tax-rates-textile-agriculture-livestock-fisheries-sectors-1619046",
-      "pubDate": "Mon, 30 Nov 2026 21:20 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2021/10/10/tax.jpg",
-      "snippet": "Cabinet also decides to cut tax rates for agriculture, livestock, and fisheries"
-    },
-    {
-      "title": "BB to issue Tk3,000cr short-term Sukuk for rural infrastructure, offering 7.50%",
-      "link": "https://www.tbsnews.net/economy/bb-issue-tk3000cr-short-term-sukuk-rural-infrastructure-offering-750-1619031",
-      "pubDate": "Mon, 30 Nov 2026 21:10 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/30/bangladesh-bank-bond.jpg",
-      "snippet": "Investors will receive a total return of Tk112 crore over the 182-day tenure, payable in a lump sum at maturity."
-    },
-    {
       "title": "Chattogram board to serve show-cause notices to 23 HSC examiners over under-marking",
       "link": "https://www.tbsnews.net/bangladesh/education/chattogram-board-serve-show-cause-notices-23-hsc-examiners-over-under-marking",
       "pubDate": "Mon, 30 Nov 2026 21:00 +0600",
@@ -461,17 +670,6 @@
       "icon": "🎓",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/21/ctg_edu_board.jpg",
       "snippet": "Board also plans action against poorly performing colleges, including those with 100% failure rates."
-    },
-    {
-      "title": "What H&M says about order shifts, price adjustments in Bangladesh's garment sector",
-      "link": "https://www.tbsnews.net/economy/what-hm-says-about-order-shifts-price-adjustments-bangladeshs-garment-sector-1618951",
-      "pubDate": "Mon, 30 Nov 2026 20:30 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/09/25/screenshot_2026-09-25_132040.png",
-      "snippet": "Responding to an email from TBS, the global fashion brand, however, did not confirm whether it had shifted any orders to India or elsewhere amid recent labour unrest and rising production costs."
     },
     {
       "title": "The erosion of tolerance and the cost to society",
@@ -505,17 +703,6 @@
       "icon": "🏥",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/30/health_minister.png",
       "snippet": "The government also plans to establish family wellbeing centres at union level and health hubs at ward level to expand access to early cancer detection, particularly for rural women."
-    },
-    {
-      "title": "Govt orders faster legal action to recover laundered assets abroad",
-      "link": "https://www.tbsnews.net/bangladesh/govt-orders-faster-civil-proceedings-mlars-recover-laundered-assets-abroad-1618801",
-      "pubDate": "Mon, 30 Nov 2026 19:00 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/07/07/p_1_stolen_asset_recovery_efforts_falter_copy.png",
-      "snippet": "3rd National Risk Assessment report on money laundering approved."
     },
     {
       "title": "Dengue: Death toll reaches 533 as one more dies",
@@ -595,28 +782,6 @@
       "snippet": "The dried fish hub emerged in the Bastuhara area of Bakalia around 20 years ago, after land was reclaimed along the banks of the Karnaphuli River."
     },
     {
-      "title": "RMG owners mull seeking low-cost loan to absorb wage hike pressure",
-      "link": "https://www.tbsnews.net/bangladesh/rmg-owners-mull-seeking-low-cost-loan-absorb-wage-hike-pressure-1618091",
-      "pubDate": "Mon, 30 Nov 2026 10:30 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/28/rmg_tram_group_nidle_3.png",
-      "snippet": "According to previous estimates, garment manufacturers currently spend around Tk7,000 crore a month on workers’ wages."
-    },
-    {
-      "title": "ICB plans Tk200cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors",
-      "link": "https://www.tbsnews.net/economy/icb-plans-tk200cr-push-revive-beximcos-stalled-korotoa-solar-repay-sukuk-investors-1618056",
-      "pubDate": "Mon, 30 Nov 2026 07:05 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2022/10/09/infographic_beximco-sukuk.jpg",
-      "snippet": "The proposed investment would be financed from the sukuk’s sinking fund, which currently holds more than Tk550 crore, along with Tk250 crore receivable from the Bangladesh Power Development Board (BPDB), which has a backlog of payments to power plant..."
-    },
-    {
       "title": "2 neuroscience centres to be set up in Dhaka, Chattogram: Health minister",
       "link": "https://www.tbsnews.net/bangladesh/health/2-neuroscience-centres-be-set-dhaka-chattogram-health-minister-1618031",
       "pubDate": "Mon, 30 Nov 2026 00:40 +0600",
@@ -659,28 +824,6 @@
       "icon": "🎓",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/07/gemini_generated_image_d93jkzd93jkzd93j.jpg",
       "snippet": "Speakers call for curriculum continuity across changes of government, stronger teacher training and education reforms that reflect future job-market and technological needs."
-    },
-    {
-      "title": "Energypac Power incurs Tk60cr loss in Q1 despite 37% revenue jump",
-      "link": "https://www.tbsnews.net/economy/stocks/energypac-power-incurs-tk60cr-loss-q1-despite-37-revenue-jump-1617871",
-      "pubDate": "Sun, 29 Nov 2026 21:40 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2025/11/23/energypac_1.jpg",
-      "snippet": "Debt burden and liquidity constraints continue to weigh on earnings."
-    },
-    {
-      "title": "Sea Pearl Beach Resort incurs Tk7.96cr loss in Jul-Sep",
-      "link": "https://www.tbsnews.net/economy/stocks/sea-pearl-beach-resort-incurs-tk796cr-loss-jul-sep-1617861",
-      "pubDate": "Sun, 29 Nov 2026 21:40 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/11/09/sea_pearl_beach_resort_and_spa_ltd_0.jpg",
-      "snippet": "Higher revenue and operating profit offset by finance costs."
     },
     {
       "title": "Experts call for stronger tobacco tax policy to curb diseases, deaths",
@@ -736,117 +879,7 @@
       "icon": "🔍",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/cotton-synthetic.jpg",
       "snippet": "As global demand shifts towards man-made fibres, Bangladesh must overcome its reliance on cotton and strengthen its supply chains, technology and skills to compete with rivals in the non-cotton apparel market"
-    },
-    {
-      "title": "Dengue: Death toll reaches 532 as 2 more die",
-      "link": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-532-2-more-die-1617571",
-      "pubDate": "Sun, 29 Nov 2026 18:10 +0600",
-      "category": "Health",
-      "color": "#c2185b",
-      "bg": "#fce4ec",
-      "icon": "🏥",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/03/dengue.jpg",
-      "snippet": "The DGHS reports 978 new hospital admissions in the 24 hours to 8am today."
-    },
-    {
-      "title": "Measles: Death toll reaches 1,389 as 3 more children die",
-      "link": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1389-3-more-children-die-1617441",
-      "pubDate": "Sun, 29 Nov 2026 16:35 +0600",
-      "category": "Health",
-      "color": "#c2185b",
-      "bg": "#fce4ec",
-      "icon": "🏥",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/07/23/measles_outbreak.jpg",
-      "snippet": "The DGHS reports 1,269 new suspected cases and 79 laboratory-confirmed infections in the 24 hours to 8am today."
-    },
-    {
-      "title": "‘We cannot allow the length of a crisis to determine the value of a child’s future’",
-      "link": "https://www.tbsnews.net/thoughts/we-cannot-allow-length-crisis-determine-value-childs-future-1617426",
-      "pubDate": "Sun, 29 Nov 2026 16:15 +0600",
-      "category": "Thoughts",
-      "color": "#455a64",
-      "bg": "#eceff1",
-      "icon": "💭",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/reena_ghelani.jpg",
-      "snippet": "In an exclusive interview with TBS, Reena Ghelani, chief executive officer of Plan International, speaks about the future of Rohingya children, the protection risks facing girls in displacement, the need for sustained humanitarian financing and why g..."
-    },
-    {
-      "title": "Over 1 lakh MFS accounts suspended, including those opened in Gopalganj, over suspicious transactions: BB",
-      "link": "https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious",
-      "pubDate": "Sun, 29 Nov 2026 15:40 +0600",
-      "category": "Banking",
-      "color": "#00796b",
-      "bg": "#e0f2f1",
-      "icon": "🏦",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/27/gopalganj-mfs.jpg",
-      "snippet": "Bangladesh Bank spokesperson Arief Hossain Khan said the accounts would remain closed until the Bangladesh Financial Intelligence Unit gave the green light to reopen them."
-    },
-    {
-      "title": "Men account for 85% of Bangladesh’s 2,305 new HIV cases",
-      "link": "https://www.tbsnews.net/bangladesh/health/men-account-85-bangladeshs-2305-new-hiv-cases-1617331",
-      "pubDate": "Sun, 29 Nov 2026 14:35 +0600",
-      "category": "Health",
-      "color": "#c2185b",
-      "bg": "#fce4ec",
-      "icon": "🏥",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/12/27/aids.png",
-      "snippet": "Around 3,200 people living with HIV remain undiagnosed, while HIV-related deaths rose to 285 in 2026."
-    },
-    {
-      "title": "Gopalganj's supplementary HSC exams to be held in Faridpur, Madaripur",
-      "link": "https://www.tbsnews.net/bangladesh/education/gopalganj-hsc-supplementary-exams-be-held-faridpur-madaripur-1617251",
-      "pubDate": "Sun, 29 Nov 2026 13:40 +0600",
-      "category": "Education",
-      "color": "#e65100",
-      "bg": "#fff3e0",
-      "icon": "🎓",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/hsc.jpg",
-      "snippet": "The HSC and equivalent examination results were published on 31 October."
-    },
-    {
-      "title": "The unspoken truth behind the COP31 collapse",
-      "link": "https://www.tbsnews.net/thoughts/unspoken-truth-behind-cop31-collapse-1617186",
-      "pubDate": "Sun, 29 Nov 2026 12:15 +0600",
-      "category": "Thoughts",
-      "color": "#455a64",
-      "bg": "#eceff1",
-      "icon": "💭",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/ezgif-8d6533292e4a4368.jpg",
-      "snippet": "When climate diplomacy retreats into smaller rooms, Bangladesh risks losing the voice it still has at the global table"
-    },
-    {
-      "title": "Bangladesh lags behind South Asia in digital progress; skills, affordability major barriers",
-      "link": "https://www.tbsnews.net/tech/bangladesh-lags-behind-south-asia-digital-progress-skills-affordability-major-barriers-adb",
-      "pubDate": "Sun, 29 Nov 2026 10:40 +0600",
-      "category": "Tech",
-      "color": "#1976d2",
-      "bg": "#e3f2fd",
-      "icon": "💻",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/workingonlaptop_01.jpg",
-      "snippet": "The findings were revealed in a joint research report by the Asian Development Bank (ADB) and GSMA Intelligence titled 'Closing the Mobile Connectivity Gap in Developing Asia and the Pacific'."
-    },
-    {
-      "title": "Why one time exit policy for loan defaulters is not working",
-      "link": "https://www.tbsnews.net/economy/banking/why-one-time-exit-policy-loan-defaulters-not-working-1617031",
-      "pubDate": "Sun, 29 Nov 2026 10:00 +0600",
-      "category": "Banking",
-      "color": "#00796b",
-      "bg": "#e0f2f1",
-      "icon": "🏦",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/29/one-time-exit-policy-stalled.png",
-      "snippet": "Although some banks have agreed to reschedule their loans, disputes with three lenders remain unresolved, preventing the group from resuming normal banking operations."
-    },
-    {
-      "title": "50th BCS: Candidates give PSC 72-hour ultimatum to publish final results",
-      "link": "https://www.tbsnews.net/bangladesh/education/50th-bcs-candidates-give-psc-72-hour-ultimatum-publish-final-results-1616851",
-      "pubDate": "Sat, 28 Nov 2026 20:50 +0600",
-      "category": "Education",
-      "color": "#e65100",
-      "bg": "#fff3e0",
-      "icon": "🎓",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/28/bcs_candidates.jpg",
-      "snippet": "Candidates demand an explanation for the commission’s failure to meet its announced deadline."
     }
   ],
-  "updatedAt": "2026-12-01T14:34:52.718Z"
+  "updatedAt": "2026-12-02T12:53:19.665Z"
 }
