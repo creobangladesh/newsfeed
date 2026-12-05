@@ -1,6 +1,94 @@
 {
   "news": [
     {
+      "title": "Bangladesh, Saudi Arabia discuss PM Tarique Rahman’s planned New Year visit",
+      "link": "https://www.tbsnews.net/foreign-policy/bangladesh-saudi-arabia-discuss-pm-tarique-rahmans-planned-new-year-visit-1623306",
+      "pubDate": "Sat, 05 Dec 2026 01:00 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/05/humaiun.jpg",
+      "snippet": "The two sides also discuss bilateral issues, developments in the Middle East and matters of common concern to the Muslim world at a meeting in Doha."
+    },
+    {
+      "title": "Bangladesh urges early mediation to avert armed conflicts",
+      "link": "https://www.tbsnews.net/foreign-policy/bangladesh-urges-early-mediation-avert-armed-conflicts-1623301",
+      "pubDate": "Sat, 05 Dec 2026 00:50 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/05/935833732_29705406412433623_7890424987789395961_n.jpg",
+      "snippet": "State Minister Humaiun Kobir calls for stronger safeguards for mediators and greater involvement of women, young people and community leaders in peace efforts."
+    },
+    {
+      "title": "KNF’s rise: From ethnic rights movement to armed insurgency",
+      "link": "https://www.tbsnews.net/bangladesh/knfs-rise-ethnic-rights-movement-armed-insurgency-1623296",
+      "pubDate": "Sat, 05 Dec 2026 00:35 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/05/knf.jpg",
+      "snippet": ""
+    },
+    {
+      "title": "Board tenure, voting provisions in new trade body rules may spark disputes: Biz leaders",
+      "link": "https://www.tbsnews.net/bangladesh/board-tenure-voting-provisions-new-trade-body-rules-may-spark-disputes-biz-leaders",
+      "pubDate": "Sat, 05 Dec 2026 00:25 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2020/07/19/ministry_of_commerce.jpg",
+      "snippet": "Conflicting provisions raise concerns over tenure, voting rights and government intervention."
+    },
+    {
+      "title": "Nari Hitoishee Foundation holds seminar to raise awareness of violence against women, children",
+      "link": "https://www.tbsnews.net/bangladesh/nari-hitoishee-foundation-holds-seminar-raise-awareness-violence-against-women-children",
+      "pubDate": "Sat, 05 Dec 2026 00:00 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/05/nari-hitoishee-fo.jpg",
+      "snippet": "Speakers call for stronger community action and survivor support."
+    },
+    {
+      "title": "Chhatra Union, Chhatra Federation demand Amir Hamza's removal from Parliament",
+      "link": "https://www.tbsnews.net/bangladesh/chhatra-union-chhatra-federation-demand-amir-hamzas-removal-parliament-1623281",
+      "pubDate": "Fri, 04 Dec 2026 23:50 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/05/chhatra_federation.jpg",
+      "snippet": "The two student organisations call for the Jamaat-e-Islami leader's arrest and prosecution over alleged inflammatory and communal remarks."
+    },
+    {
+      "title": "13 wild animals rescued from TMSS zoo in Bogura",
+      "link": "https://www.tbsnews.net/bangladesh/13-wild-animals-rescued-tmss-zoo-bogura-1623286",
+      "pubDate": "Fri, 04 Dec 2026 23:40 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/05/bogura_wildlife.jpg",
+      "snippet": "The rescued animals include five monkeys, a dove, a jungle cat, two crested serpent eagles, two black kites, a blossom-headed parakeet and a civet."
+    },
+    {
+      "title": "BNP leader stabbed to death in Gulistan",
+      "link": "https://www.tbsnews.net/bangladesh/crime/bnp-leader-stabbed-death-gulistan-1623271",
+      "pubDate": "Fri, 04 Dec 2026 23:40 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2024/03/08/tbs_13.png",
+      "snippet": "The 22-year-old, who also sold T-shirts on Gulistan's footpaths, was attacked by unidentified assailants and later died at Dhaka Medical College Hospital."
+    },
+    {
       "title": "Search continues for missing BGB member, two civilians after KNF clash",
       "link": "https://www.tbsnews.net/bangladesh/search-continues-missing-bgb-member-two-civilians-after-knf-clash-1623266",
       "pubDate": "Fri, 04 Dec 2026 22:55 +0600",
@@ -23,17 +111,6 @@
       "snippet": "The gold, worth an estimated Tk10.51 crore, was found concealed beneath a waste bin in the washroom of a Bangkok-arriving flight."
     },
     {
-      "title": "'We'll talk tonight': BGB soldier Rajib's final call leaves wife, children waiting in grief",
-      "link": "https://www.tbsnews.net/bangladesh/well-talk-tonight-bgb-soldier-rajibs-final-call-leaves-wife-children-waiting-grief",
-      "pubDate": "Fri, 04 Dec 2026 21:25 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/rajib_bgb_member.jpg",
-      "snippet": "Lance Naik Rajib Jamaddar told his wife he was heading to a remote duty station with poor mobile coverage and promised to call at night. He never made it home."
-    },
-    {
       "title": "'All my dreams are over': Family's only earning son killed in Bandarban gunfight",
       "link": "https://www.tbsnews.net/bangladesh/all-my-dreams-are-over-familys-only-earning-son-killed-bandarban-gunfight-1623246",
       "pubDate": "Fri, 04 Dec 2026 21:25 +0600",
@@ -43,6 +120,17 @@
       "icon": "🇧🇩",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/gazipur_mehedi_04122026_11.jpg",
       "snippet": "The 22-year-old was his family's only earning member; his death has left his farmer father, mother and two younger sisters facing an uncertain future."
+    },
+    {
+      "title": "'We'll talk tonight': BGB soldier Rajib's final call leaves wife, children waiting in grief",
+      "link": "https://www.tbsnews.net/bangladesh/well-talk-tonight-bgb-soldier-rajibs-final-call-leaves-wife-children-waiting-grief",
+      "pubDate": "Fri, 04 Dec 2026 21:25 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/rajib_bgb_member.jpg",
+      "snippet": "Lance Naik Rajib Jamaddar told his wife he was heading to a remote duty station with poor mobile coverage and promised to call at night. He never made it home."
     },
     {
       "title": "Passenger bus set on fire in Dhaka's Norda",
@@ -111,17 +199,6 @@
       "snippet": "Why the next generation of UN climate conferences must connect political commitments with practical implementation, meaningful partnerships and measurable results"
     },
     {
-      "title": "Missing schoolgirl found dead near uncle's house in Bagerhat",
-      "link": "https://www.tbsnews.net/bangladesh/missing-schoolgirl-found-dead-near-uncles-house-bagerhat-1623181",
-      "pubDate": "Fri, 04 Dec 2026 20:00 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/img-20261204-wa0028.jpg",
-      "snippet": "She went missing this evening; police suspect murder and are investigating the circumstances surrounding her death."
-    },
-    {
       "title": "Those seeking to undermine country's development creating border instability: State minister",
       "link": "https://www.tbsnews.net/bangladesh/those-seeking-undermine-countrys-development-creating-border-instability-state-minister",
       "pubDate": "Fri, 04 Dec 2026 20:00 +0600",
@@ -131,6 +208,17 @@
       "icon": "🇧🇩",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/amit_state_minister.jpg",
       "snippet": "He accuses Awami League activists of fomenting border tensions to facilitate the return of ousted party leaders and activists to Bangladesh."
+    },
+    {
+      "title": "Missing schoolgirl found dead near uncle's house in Bagerhat",
+      "link": "https://www.tbsnews.net/bangladesh/missing-schoolgirl-found-dead-near-uncles-house-bagerhat-1623181",
+      "pubDate": "Fri, 04 Dec 2026 20:00 +0600",
+      "category": "Bangladesh",
+      "color": "#0288d1",
+      "bg": "#e1f5fe",
+      "icon": "🇧🇩",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/img-20261204-wa0028.jpg",
+      "snippet": "She went missing this evening; police suspect murder and are investigating the circumstances surrounding her death."
     },
     {
       "title": "'False and misleading': Bangladesh High Commission rejects The Telegraph report on discontent in military",
@@ -144,92 +232,15 @@
       "snippet": "In a rejoinder, the mission disputed claims of military dissatisfaction over the August 2024 political change and said transport links with southern Bangladesh remained operational."
     },
     {
-      "title": "Terror will not weaken BGB's resolve, resistance to be strengthened: DG",
-      "link": "https://www.tbsnews.net/bangladesh/terror-will-not-weaken-bgbs-resolve-resistance-be-strengthened-dg-1623171",
-      "pubDate": "Fri, 04 Dec 2026 19:35 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/bgb-dg.jpg",
-      "snippet": "Three BGB personnel found dead after armed clash with KNF; one guard and two civilian drivers remain missing."
-    },
-    {
-      "title": "2 held in Ctg over firearms hidden under fish and ice on bus",
-      "link": "https://www.tbsnews.net/bangladesh/2-held-ctg-over-firearms-hidden-under-fish-and-ice-bus-1623161",
-      "pubDate": "Fri, 04 Dec 2026 19:30 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/ctg_arrest.jpg",
-      "snippet": "Police recovered three locally made shotguns and 10 rounds of ammunition from a fish box during a search at the Moijjartek checkpoint in Karnaphuli."
-    },
-    {
-      "title": "Govt taking necessary steps over Bandarban incident: State minister",
-      "link": "https://www.tbsnews.net/bangladesh/govt-taking-necessary-steps-over-bandarban-incident-state-minister-1623141",
-      "pubDate": "Fri, 04 Dec 2026 19:05 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/mir_helal.jpg",
-      "snippet": "Additional personnel deployed as Army, BGB and other law enforcement agencies remain on alert, he says."
-    },
-    {
-      "title": "SriLankan Airlines flight makes emergency landing in Dhaka",
-      "link": "https://www.tbsnews.net/economy/aviation/srilankan-airlines-flight-makes-emergency-landing-dhaka-1623146",
-      "pubDate": "Fri, 04 Dec 2026 19:00 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/srilankan_airlines.jpg",
-      "snippet": "The aircraft landed safely after a technical issue and later left Dhaka with passengers on board at 4:58pm."
-    },
-    {
       "title": "Measles: Death toll rises to 1,409 as 2 more children die",
       "link": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-rises-1409-2-more-children-die-1623126",
       "pubDate": "Fri, 04 Dec 2026 18:35 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
+      "category": "Health",
+      "color": "#c2185b",
+      "bg": "#fce4ec",
+      "icon": "🏥",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/07/23/measles_outbreak.jpg",
       "snippet": "Bangladesh has recorded 271,241 suspected measles cases since the outbreak began, with 27,075 laboratory-confirmed infections."
-    },
-    {
-      "title": "SRB arrests 3 over killing of alleged criminal in Dhaka's Adabor",
-      "link": "https://www.tbsnews.net/bangladesh/crime/db-sumon-group-killed-rizu-over-turf-rivalry-adabor-srb-1623121",
-      "pubDate": "Fri, 04 Dec 2026 18:20 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/04/rizu_murder.jpg",
-      "snippet": "Three accused arrested within 12 hours of the murder; two swords allegedly used in the killing recovered."
-    },
-    {
-      "title": "Youth injured in crude bomb blast inside Suhrawardy Udyan",
-      "link": "https://www.tbsnews.net/bangladesh/crime/youth-injured-crude-bomb-blast-inside-suhrawardy-udyan-1623116",
-      "pubDate": "Fri, 04 Dec 2026 18:10 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/09/18/crude_bomb.jpg",
-      "snippet": "Police detain 20-year-old after explosion near Ramna Kali Mandir."
-    },
-    {
-      "title": "Jamaat, NCP condemn attack on security forces in Bandarban",
-      "link": "https://www.tbsnews.net/bangladesh/politics/jamaat-ncp-condemn-attack-security-forces-bandarban-1623101",
-      "pubDate": "Fri, 04 Dec 2026 17:40 +0600",
-      "category": "Bangladesh",
-      "color": "#0288d1",
-      "bg": "#e1f5fe",
-      "icon": "🇧🇩",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/01/07/tbs.jpg",
-      "snippet": "The parties condemned the armed attack that left an Army member and three BGB personnel dead, while one BGB member and two civilian drivers remain missing."
     },
     {
       "title": "3rd terminal targets 20m passengers, 15-minute baggage delivery",
@@ -736,51 +747,7 @@
       "icon": "📈",
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/bb_and_dse_.jpg",
       "snippet": "The proposal aims to give financially stronger banks greater flexibility in cash dividend payouts while allowing others time to raise paid-up capital."
-    },
-    {
-      "title": "Break on foreign project loans as debt burden balloons",
-      "link": "https://www.tbsnews.net/economy/break-foreign-project-loans-debt-burden-balloons-1620436",
-      "pubDate": "Wed, 02 Dec 2026 01:25 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/debt-burden.png",
-      "snippet": "Govt cuts foreign project loan by Tk35,000cr as debt servicing doubles inflows."
-    },
-    {
-      "title": "Dollar rate climbs Tk1 in a week to Tk126.20 amid supply pressures",
-      "link": "https://www.tbsnews.net/economy/banking/dollar-rate-climbs-tk1-week-tk12620-amid-supply-pressures-1620431",
-      "pubDate": "Wed, 02 Dec 2026 00:55 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/02/20/br7svige4vpqzdltixg6he7eym.jpg",
-      "snippet": "Higher fuel import bills, mounting payment obligations adding to foreign currency demand."
-    },
-    {
-      "title": "Khosru for self-regulation to ensure good governance in financial, corporate sectors",
-      "link": "https://www.tbsnews.net/economy/khosru-self-regulation-ensure-good-governance-financial-corporate-sectors-1620426",
-      "pubDate": "Wed, 02 Dec 2026 00:35 +0600",
-      "category": "Economy",
-      "color": "#2e7d32",
-      "bg": "#e8f5e9",
-      "icon": "📈",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/02/khosru.jpeg",
-      "snippet": "He says laws and government oversight alone will not bring meaningful changes unless professional organisations develop the capacity to regulate their own members."
-    },
-    {
-      "title": "Complaint filed with ministry seeking probe into two education engineering officials over graft allegations",
-      "link": "https://www.tbsnews.net/bangladesh/education/complaint-filed-ministry-seeking-probe-two-education-engineering-officials-over",
-      "pubDate": "Wed, 02 Dec 2026 00:10 +0600",
-      "category": "Education",
-      "color": "#e65100",
-      "bg": "#fff3e0",
-      "icon": "🎓",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/03/16/education_ministry.jpg",
-      "snippet": "The four-page complaint, submitted on 29 November, alleges financial irregularities in the Haor project, commission dealings and irregular payments to contractors, but the claims could not be independently verified."
     }
   ],
-  "updatedAt": "2026-12-04T17:44:06.469Z"
+  "updatedAt": "2026-12-05T00:40:23.380Z"
 }
